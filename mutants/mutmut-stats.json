@@ -1,0 +1,90 @@
+{
+    "tests_by_mangled_function_name": {
+        "calculator.calculator.x\u01c1Calculator\u01c1add": [
+            "tests/test_calculator.py::TestAddition::test_add_positive_and_negative",
+            "tests/test_calculator.py::TestMaxInput::test_validate_input",
+            "tests/test_calculator.py::TestAddition::test_add_positive_numbers",
+            "tests/test_calculator.py::TestAddition::test_add_negative_and_positive",
+            "tests/test_calculator.py::TestAddition::test_add_positive_with_zero",
+            "tests/test_calculator.py::TestAddition::test_add_zero_with_positive",
+            "tests/test_calculator.py::TestAddition::test_add_floats",
+            "tests/test_calculator.py::TestAddition::test_add_negative_numbers"
+        ],
+        "calculator.calculator.x\u01c1Calculator\u01c1divide": [
+            "tests/test_calculator.py::TestDivision::test_divide_positive_numbers",
+            "tests/test_calculator.py::TestDivisionValue::test_divisor_not_zero"
+        ],
+        "calculator.calculator.x\u01c1Calculator\u01c1subtract": [
+            "tests/test_calculator.py::TestSubtraction::test_subtract_positive_numbers"
+        ],
+        "calculator.calculator.x\u01c1Calculator\u01c1multiply": [
+            "tests/test_calculator.py::TestMultiplication::test_multiply_positive_numbers"
+        ],
+        "calculator.calculator.x\u01c1Calculator\u01c1validate_inputs": [
+            "tests/test_calculator.py::TestAddition::test_add_positive_and_negative",
+            "tests/test_calculator.py::TestMaxInput::test_validate_input",
+            "tests/test_calculator.py::TestAddition::test_add_positive_numbers",
+            "tests/test_calculator.py::TestMultiplication::test_multiply_positive_numbers",
+            "tests/test_calculator.py::TestSubtraction::test_subtract_positive_numbers",
+            "tests/test_calculator.py::TestDivision::test_divide_positive_numbers",
+            "tests/test_calculator.py::TestAddition::test_add_negative_and_positive",
+            "tests/test_calculator.py::TestAddition::test_add_positive_with_zero",
+            "tests/test_calculator.py::TestAddition::test_add_zero_with_positive",
+            "tests/test_calculator.py::TestAddition::test_add_floats",
+            "tests/test_calculator.py::TestAddition::test_add_negative_numbers"
+        ],
+        "calculator.calculator.x\u01c1Calculator\u01c1zero_value": [
+            "tests/test_calculator.py::TestDivision::test_divide_positive_numbers",
+            "tests/test_calculator.py::TestDivisionValue::test_divisor_not_zero"
+        ]
+    },
+    "duration_by_test": {
+        "tests/test_calculator.py::TestAddition::test_add_negative_and_positive": 5.520903505384922e-05,
+        "tests/test_calculator.py::TestAddition::test_add_floats": 8.341716602444649e-05,
+        "tests/test_calculator.py::TestAddition::test_add_zero_with_positive": 2.5084009394049644e-05,
+        "tests/test_calculator.py::TestAddition::test_add_positive_and_negative": 2.2792024537920952e-05,
+        "tests/test_calculator.py::TestDivisionValue::test_divisor_not_zero": 3.7582824006676674e-05,
+        "tests/test_calculator.py::TestSubtraction::test_subtract_positive_numbers": 2.345792017877102e-05,
+        "tests/test_calculator.py::TestMultiplication::test_multiply_positive_numbers": 2.5209039449691772e-05,
+        "tests/test_calculator.py::TestMaxInput::test_validate_input": 3.1125033274292946e-05,
+        "tests/test_calculator.py::TestDivision::test_divide_positive_numbers": 2.4833017960190773e-05,
+        "tests/test_calculator.py::TestAddition::test_add_negative_numbers": 2.1916814148426056e-05,
+        "tests/test_calculator.py::TestAddition::test_add_positive_numbers": 2.1750107407569885e-05,
+        "tests/test_calculator.py::TestAddition::test_add_positive_with_zero": 2.1582935005426407e-05
+    },
+    "stats_time": 0.135312,
+    "function_hashes": {
+        "calculator.calculator.x\u01c1Calculator\u01c1validate_inputs": "02f38dbd03a0",
+        "calculator.calculator.x\u01c1Calculator\u01c1zero_value": "822280c32971",
+        "calculator.calculator.x\u01c1Calculator\u01c1add": "33d3c5a5c6d6",
+        "calculator.calculator.x\u01c1Calculator\u01c1subtract": "83c46c88a5cd",
+        "calculator.calculator.x\u01c1Calculator\u01c1multiply": "c9f1543e8615",
+        "calculator.calculator.x\u01c1Calculator\u01c1divide": "8e2ca1c86d64"
+    },
+    "function_dependencies": {
+        "calculator.calculator.x\u01c1Calculator\u01c1validate_inputs": [
+            "calculator.calculator.x\u01c1Calculator\u01c1multiply",
+            "calculator.calculator.x\u01c1Calculator\u01c1divide",
+            "calculator.calculator.x\u01c1Calculator\u01c1add",
+            "calculator.calculator.x\u01c1Calculator\u01c1subtract"
+        ],
+        "calculator.calculator.x\u01c1Calculator\u01c1zero_value": [
+            "calculator.calculator.x\u01c1Calculator\u01c1divide"
+        ]
+    },
+    "config_fingerprint": {
+        "test_execution": "2e38e77b22c3",
+        "test_selection": "5955b66c0091",
+        "timeout": "d3052321fdc3",
+        "type_check": "2e38e77b22c3",
+        "mutant_generation": "2e38e77b22c3"
+    },
+    "watched_file_hashes": {
+        "setup.cfg": "baf74842b241",
+        ".coveragerc": "4616ffbe5319"
+    },
+    "git_commit": "9c5df5f418edfed4a359418ed1d01c698851f624",
+    "test_file_hashes": {
+        "tests/test_calculator.py": "adba2c37dace"
+    }
+}
