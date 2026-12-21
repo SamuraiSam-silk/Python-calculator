@@ -135,7 +135,7 @@ class TestMultiplication:
         b = 7
         expected = 35
 
-        result = calc.multiply(a,b)
+        result = calc.multiply(a, b)
 
         assert result == expected
 
@@ -151,9 +151,10 @@ class TestDivision:
         b = 6
 
         expected = 8
-        result = calc.divide(a,b)
+        result = calc.divide(a, b)
 
         assert result == expected
+
 
 class TestDivisionValue:
     def test_divisor_not_zero(self):
@@ -164,12 +165,12 @@ class TestDivisionValue:
         # assert isinstance(result, ValueError)
         # assert str(result) == "Cannot divide by zero"
         with pytest.raises(ValueError) as exc_info:
-            result = calc.divide(a,b)
+            result = calc.divide(a, b)
 
         assert str(exc_info.value) == "Cannot divide by zero"
 
-class TestMaxInput:
 
+class TestMaxInput:
     def test_validate_input(self):
         calc = Calculator()
         a = 1000001
@@ -179,10 +180,6 @@ class TestMaxInput:
         # assert str(result) == "Out of Range"
 
         with pytest.raises(InvalidInputException) as expected:
-            result = calc.add(a,b)
-        
+            result = calc.add(a, b)
+
         assert str(expected.value) == "Out of Range"
-
-
-
-
